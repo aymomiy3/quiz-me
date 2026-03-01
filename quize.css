@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    min-height: 100vh;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 128, 0.879);
+    font-size: 1.2em;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.container{
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    gap: 1em;
+    align-items: center;
+    border: none;
+    border-radius: 20px;
+    color: navy;
+     background-color: azure;
+    padding: 30px 50px;
+    /* margin: 1.6em; */
+    margin: 100px auto 0;
+    width: 90%;
+    max-width: 600px;
+}
+
+h1{
+    border-bottom: 2px solid rgb(21, 21, 77);
+    font-weight: 300;
+    color: rgb(21, 21, 77);
+    font-size: 1.3em;
+    display: block;
+    padding-bottom: 10px;
+    width: 100%;
+}
+.qtn-ans{
+    /* display: flex;
+    flex-direction: column;
+    justify-content: flex-start; */
+    /* gap: 1em; */
+    width: 100%;
+    padding: 20px 0;
+}
+
+
+#question{
+    font-size: 0.8em;
+    font-weight: 100;
+}
+#answer{
+    display: flex;
+    flex-flow: column;
+    gap: 1em;
+}
+#answer .btn {
+    list-style: none;
+    font-size: 0.6em;
+    font-weight: 300;
+    background-color: azure;
+    border: 1px solid  rgb(21, 21, 77) ;
+    border-radius: 5px;
+    padding: 1em;
+    margin: 10px;
+    cursor: pointer;
+    text-align: left;
+    transition: 0.2s ease-in;
+}
+#answer .btn:hover:not([disabled]){
+    background-color: rgba(0, 0, 128, 0.879);
+    color: azure;
+}
+.btn:disabled{
+    cursor: no-drop;
+}
+
+#next-btn{
+    background-color: rgba(0, 0, 128, 0.879);
+    color: azure;
+    padding: 0.2em 0.6em;
+    text-decoration: none;
+    margin: 20px auto 0;
+    display: none;
+    cursor: pointer;
+    transition: 0.3s ease ;
+}
+#next-btn:hover{
+    background-color: rgba(0, 0, 128, 0.658);
+    
+}
+.correct{
+    background-color: rgb(132, 216, 132) !important;
+}
+.incorrect{
+    background-color: rgb(212, 103, 97) !important;
+}
